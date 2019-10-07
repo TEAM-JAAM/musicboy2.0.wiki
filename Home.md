@@ -1,1 +1,1 @@
-[Presets](https://github.com/TEAM-JAAM/musicboy2.0/wiki/Synth-Presets)
+[Presets](https://github.com/Tonejs/Presets)
