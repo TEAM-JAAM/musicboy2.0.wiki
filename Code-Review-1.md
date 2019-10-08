@@ -7,6 +7,11 @@
 * Sequence create and delete is expensive
 * Scalability vs. Features
 
+## Beta Testing Qs
+* Suggestions
+* User flow
+* Additional features
+
 ## To Dos
 * Additional instruments
 * Invite users on single project page
