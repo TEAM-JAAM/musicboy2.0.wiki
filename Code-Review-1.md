@@ -5,6 +5,7 @@
 * Creating sequence on play
 * Optimize for scalability
 * Sequence create and delete is expensive
+* Scalability vs. Features
 
 ## To Dos
 * Additional instruments
