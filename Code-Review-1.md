@@ -7,6 +7,12 @@
 * Sequence create and delete is expensive
 * Scalability vs. Features
 
+## Real Time Collaboration
+* What do we want this to look like
+* Should not just be sequencer view
+* Chat functionality
+* Invite users
+
 ## Beta Testing Qs
 * Suggestions
 * User flow
